@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SIAMO</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">চ্যাট</string>
+    <string name="nav_calls">কল</string>
+    <string name="nav_status">স্ট্যাটাস</string>
+    <string name="nav_profile">প্রোফাইল</string>
+
+    <!-- Top bar -->
+    <string name="top_bar_logo_cd">SIAMO লোগো</string>
+    <string name="top_bar_profile_cd">প্রোফাইল খুলুন</string>
+    <string name="top_bar_back_cd">ফিরে যান</string>
+    <string name="top_bar_subtitle_chats">আলাপচারিতা</string>
+    <string name="top_bar_subtitle_calls">ভয়েস ও ভিডিও</string>
+    <string name="top_bar_subtitle_status">মুহূর্ত</string>
+    <string name="top_bar_subtitle_profile">পরিচয় ও সেটিংস</string>
+
+    <!-- Search -->
+    <string name="search_placeholder_chats">আলাপচারিতা খুঁজুন</string>
+    <string name="search_placeholder_calls">কল খুঁজুন</string>
+    <string name="search_placeholder_status">স্ট্যাটাস খুঁজুন</string>
+    <string name="search_clear_cd">অনুসন্ধান মুছুন</string>
+    <string name="search_icon_cd">অনুসন্ধান</string>
+
+    <!-- Empty states -->
+    <string name="empty_chats_title">শান্ত ও প্রস্তুত</string>
+    <string name="empty_chats_body">আপনার ব্যক্তিগত আলাপচারিতা এখানে থাকবে—পরিচ্ছন্ন, শান্ত এবং মনোযোগের জন্য নির্মিত।</string>
+    <string name="empty_calls_title">এখনও কোনো কল নেই</string>
+    <string name="empty_calls_body">কলিং সুবিধা চালু হলে সাম্প্রতিক ভয়েস ও ভিডিও সংযোগগুলো এখানে দেখা যাবে।</string>
+    <string name="empty_status_title">এখনও কিছু শেয়ার করা হয়নি</string>
+    <string name="empty_status_body">আপনার কাছের মানুষদের সংক্ষিপ্ত মুহূর্ত ও আপডেটের জন্য একটি শান্ত জায়গা।</string>
+    <string name="empty_search_title">কোনো ফলাফল পাওয়া যায়নি</string>
+    <string name="empty_search_body">\"%1$s\" এর সাথে কোনো মিল পাওয়া যায়নি। অন্য শব্দ চেষ্টা করুন অথবা অনুসন্ধান মুছুন।</string>
+
+    <!-- Profile overview & identity system -->
+    <string name="profile_heading">আপনার SIAMO পরিচয়</string>
+    <string name="profile_subtitle">স্থায়ী SIAMO ID পেতে, একটি কাস্টম @username বেছে নিতে এবং ডিসপ্লে নাম সাজাতে সাইন ইন করুন।</string>
+    <string name="profile_section_identity">পরিচয়</string>
+    <string name="profile_section_settings">সেটিংস</string>
+    <string name="profile_section_app">অ্যাপ্লিকেশন</string>
+    <string name="profile_label_display_name">ডিসপ্লে নাম</string>
+    <string name="profile_label_username">ইউজারনেম</string>
+    <string name="profile_label_siamo_id">SIAMO ID</string>
+    <string name="profile_permanent_badge">স্থায়ী</string>
+    <string name="profile_not_assigned_id">অ্যাকাউন্ট তৈরির সময় নির্ধারিত হবে</string>
+    <string name="profile_not_set_username">এখনও নির্ধারিত হয়নি</string>
+    <string name="profile_not_set_display_name">এখনও সেট করা হয়নি</string>
+    <string name="profile_backend_notice">Firebase সেবা চালু হলে ব্যাকএন্ড পরিচয় সিঙ্ক সক্রিয় হবে।</string>
+    <string name="profile_copy_id_cd">SIAMO ID কপি করুন</string>
+    <string name="profile_copy_username_cd">ইউজারনেম কপি করুন</string>
+    <string name="profile_copied_feedback">কপি হয়েছে</string>
+    <string name="profile_edit_display_name_cd">ডিসপ্লে নাম সম্পাদনা করুন</string>
+    <string name="profile_edit_username_cd">ইউজারনেম সম্পাদনা করুন</string>
+    <string name="profile_change_photo_cd">প্রোফাইল ছবি নির্বাচন করুন</string>
+    <string name="profile_remove_photo">ছবি সরান</string>
+    <string name="profile_photo_saved">প্রোফাইল ছবি লোকালি সংরক্ষিত হয়েছে</string>
+    <string name="profile_photo_error">নির্বাচিত ছবি সংরক্ষণ করা যায়নি</string>
+    <string name="profile_completion_title">প্রোফাইল সম্পূর্ণতা</string>
+    <string name="profile_completion_value">%1$d%% সম্পূর্ণ</string>
+    <string name="profile_save">সংরক্ষণ</string>
+    <string name="profile_cancel">বাতিল</string>
+    <string name="profile_check_availability">উপলব্ধতা যাচাই</string>
+    <string name="profile_dialog_username_title">@username বেছে নিন</string>
+    <string name="profile_dialog_username_hint">৩–২৪ অক্ষর: a–z, 0–9, ডট বা আন্ডারস্কোর</string>
+    <string name="profile_dialog_display_name_title">ডিসপ্লে নাম সম্পাদনা</string>
+    <string name="profile_dialog_display_name_hint">আপনার ইউজারনেম ও SIAMO ID থেকে আলাদাভাবে প্রদর্শিত হবে</string>
+    <string name="profile_username_checking">উপলব্ধতা যাচাই করা হচ্ছে…</string>
+    <string name="profile_username_available">ইউজারনেমের ফরম্যাট সঠিক ও উপলব্ধ</string>
+    <string name="profile_username_taken">এই ইউজারনেমটি ইতিমধ্যে ব্যবহৃত</string>
+    <string name="profile_username_backend_pending">ফরম্যাট সঠিক — Firebase চালু হলে উপলব্ধতা যাচাই হবে।</string>
+    <string name="profile_error_username_empty">একটি ইউজারনেম লিখুন</string>
+    <string name="profile_error_username_short">কমপক্ষে ৩টি অক্ষর প্রয়োজন</string>
+    <string name="profile_error_username_long">সর্বোচ্চ ২৪টি অক্ষর অনুমোদিত</string>
+    <string name="profile_error_username_chars">শুধুমাত্র ছোট হাতের ইংরেজি অক্ষর, সংখ্যা, ডট বা আন্ডারস্কোর ব্যবহার করুন</string>
+    <string name="profile_error_username_boundary">ডট দিয়ে শুরু বা শেষ করা যাবে না এবং পরপর দুটি ডট দেওয়া যাবে না</string>
+    <string name="profile_error_username_reserved">এই ইউজারনেমটি সংরক্ষিত</string>
+    <string name="profile_error_display_name_invalid">সঠিক ডিসপ্লে নাম লিখুন (১–৫০ অক্ষর)</string>
+    <string name="profile_label_name">অ্যাপ</string>
+    <string name="profile_label_package">প্যাকেজ</string>
+    <string name="profile_label_version">সংস্করণ</string>
+    <string name="profile_label_language">ভাষা</string>
+    <string name="profile_language_value">বাংলা</string>
+    <string name="profile_badge_ready">পরিচয় কাঠামো প্রস্তুত</string>
+
+    <!-- Settings hub items -->
+    <string name="settings_account_title">অ্যাকাউন্ট তথ্য</string>
+    <string name="settings_account_subtitle">ফোন, স্ট্যাটাস, SIAMO ID ও ইউজারনেম</string>
+    <string name="settings_privacy_title">গোপনীয়তা ও নিরাপত্তা</string>
+    <string name="settings_privacy_subtitle">দৃশ্যমানতা, রিড রিসিপ্ট, অ্যাপ লক ও ডিভাইস</string>
+    <string name="settings_language_title">ভাষা</string>
+    <string name="settings_appearance_title">থিম ও চেহারা</string>
+    <string name="settings_backup_title">ব্যাকআপ ও রিস্টোর</string>
+    <string name="settings_backup_subtitle">এনক্রিপ্টেড লোকাল ও Google Drive কাঠামো</string>
+    <string name="settings_storage_title">স্টোরেজ ব্যবস্থাপনা</string>
+    <string name="settings_storage_subtitle">মিডিয়া, ক্যাশ পরিষ্কার ও ডেটা ব্যবহার</string>
+    <string name="settings_help_title">সহায়তা ও পরিচিতি</string>
+    <string name="settings_help_subtitle">প্রশ্নোত্তর, অ্যাপ সংস্করণ ও নীতিমালা</string>
+    <string name="settings_logout_title">লগ আউট</string>
+    <string name="settings_delete_account_title">অ্যাকাউন্ট মুছে ফেলুন</string>
+
+    <!-- Account information -->
+    <string name="account_email_label">নিবন্ধিত ইমেইল</string>
+    <string name="account_phone_label">নিবন্ধিত ফোন নম্বর</string>
+    <string name="account_created_label">অ্যাকাউন্ট তৈরির তারিখ</string>
+    <string name="account_status_label">অ্যাকাউন্ট অবস্থা</string>
+    <string name="account_status_not_signed_in">সাইন ইন করা নেই</string>
+    <string name="account_status_active">সক্রিয়</string>
+    <string name="account_data_unavailable">Firebase Auth চালু হলে দেখা যাবে</string>
+    <string name="account_honest_notice">অনুপলব্ধ চিহ্নিত তথ্যগুলো দেখতে সংযুক্ত Firebase অ্যাকাউন্ট প্রয়োজন। লোকাল সেটিংস সার্ভার পরিচয় থেকে আলাদা থাকে।</string>
+
+    <!-- Privacy & Security -->
+    <string name="privacy_section_visibility">দৃশ্যমানতা</string>
+    <string name="privacy_section_activity">কার্যকলাপ</string>
+    <string name="privacy_section_security">নিরাপত্তা</string>
+    <string name="privacy_section_sessions">ডিভাইস ও সেশন</string>
+    <string name="privacy_last_seen">সর্বশেষ দেখা</string>
+    <string name="privacy_online_status">অনলাইন অবস্থা</string>
+    <string name="privacy_profile_photo">প্রোফাইল ছবি</string>
+    <string name="privacy_about">পরিচিতি</string>
+    <string name="privacy_status">স্ট্যাটাস গোপনীয়তা</string>
+    <string name="privacy_read_receipts">রিড রিসিপ্ট</string>
+    <string name="privacy_read_receipts_desc">বন্ধ করলে আপনি রিড রিসিপ্ট পাঠাবেন না বা পাবেন না।</string>
+    <string name="privacy_blocked_users">ব্লক করা ব্যবহারকারী</string>
+    <string name="privacy_blocked_users_desc">ব্যাকএন্ড সেবা চালু হলে সিঙ্ক হবে</string>
+    <string name="privacy_app_lock">অ্যাপ লক</string>
+    <string name="privacy_app_lock_desc">SIAMO খোলার আগে যাচাইকরণ প্রয়োজন হবে</string>
+    <string name="privacy_app_lock_pending">এখনও সক্রিয় নয় — পরবর্তী আপডেটে লক সুরক্ষা চালু হবে</string>
+    <string name="privacy_biometric">বায়োমেট্রিক আনলক</string>
+    <string name="privacy_biometric_desc">সমর্থিত হলে ফিঙ্গারপ্রিন্ট বা ফেস আনলক ব্যবহার করুন</string>
+    <string name="privacy_biometric_unavailable">এই ডিভাইসে বায়োমেট্রিক সুবিধা অনুপলব্ধ</string>
+    <string name="privacy_lock_timeout">লক সময়সীমা</string>
+    <string name="privacy_active_devices">সক্রিয় ডিভাইস</string>
+    <string name="privacy_active_devices_desc">Firebase যুক্ত হলে ডিভাইস সেশন ব্যবস্থাপনা সক্রিয় হবে</string>
+    <string name="privacy_opt_everyone">সবার জন্য</string>
+    <string name="privacy_opt_contacts">আমার কন্টাক্ট</string>
+    <string name="privacy_opt_nobody">কেউ না</string>
+    <string name="privacy_opt_same_as_last_seen">সর্বশেষ দেখার মতো</string>
+    <string name="lock_timeout_immediately">তাৎক্ষণিকভাবে</string>
+    <string name="lock_timeout_one_min">১ মিনিট</string>
+    <string name="lock_timeout_five_min">৫ মিনিট</string>
+    <string name="lock_timeout_fifteen_min">১৫ মিনিট</string>
+
+    <!-- Language -->
+    <string name="language_heading">অ্যাপের ভাষা নির্বাচন করুন</string>
+    <string name="language_english">English</string>
+    <string name="language_english_sub">ডিফল্ট</string>
+    <string name="language_bangla">বাংলা</string>
+    <string name="language_bangla_sub">Bangla</string>
+    <string name="language_hint">আপনার নির্বাচন লোকালি সংরক্ষিত হবে এবং সম্পূর্ণ SIAMO অ্যাপে প্রয়োগ হবে।</string>
+
+    <!-- Appearance -->
+    <string name="appearance_heading">থিম নির্বাচন</string>
+    <string name="appearance_system">সিস্টেম ডিফল্ট</string>
+    <string name="appearance_system_desc">স্বয়ংক্রিয়ভাবে আপনার ডিভাইস সেটিংস অনুসরণ করবে</string>
+    <string name="appearance_light">লাইট</string>
+    <string name="appearance_light_desc">ক্রিম হোয়াইট সারফেস ও রয়্যাল পার্পল অ্যাকসেন্ট</string>
+    <string name="appearance_dark">ডার্ক</string>
+    <string name="appearance_dark_desc">ডার্ক পার্পল সারফেস ও সংযত রয়্যাল গোল্ড</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status_label">ব্যাকআপ অবস্থা</string>
+    <string name="backup_status_not_configured">কনফিগার করা হয়নি</string>
+    <string name="backup_last_time_label">সর্বশেষ ব্যাকআপ</string>
+    <string name="backup_size_label">ব্যাকআপ আকার</string>
+    <string name="backup_none_yet">এখনও নেই</string>
+    <string name="backup_local_title">লোকাল এনক্রিপ্টেড ব্যাকআপ</string>
+    <string name="backup_local_desc">কাঠামো প্রস্তুত। ডিভাইসে সংরক্ষণের আগে ব্যবহারকারীর পাসওয়ার্ড বা রিকভারি কী দিয়ে ব্যাকআপ এনক্রিপ্ট করার জন্য নকশা করা হয়েছে।</string>
+    <string name="backup_drive_title">Google Drive ব্যাকআপ</string>
+    <string name="backup_drive_desc">Google Drive OAuth এবং Firebase ইন্টিগ্রেশন এখনও কনফিগার করা হয়নি। কোনো ক্লাউড ব্যাকআপ সম্পন্ন হয়নি।</string>
+    <string name="backup_expired_rule">মেয়াদোত্তীর্ণ বার্তাগুলো ব্যাকআপ থেকে স্বয়ংক্রিয়ভাবে বাদ পড়বে এবং রিস্টোরের পর কখনো ফিরে আসবে না।</string>
+    <string name="backup_key_notice">গুরুত্বপূর্ণ: এনক্রিপ্টেড ব্যাকআপ রিস্টোর করতে আপনার পাসওয়ার্ড বা রিকভারি কী প্রয়োজন হবে। হারিয়ে গেলে SIAMO তা পুনরুদ্ধার করতে পারবে না।</string>
+    <string name="backup_action_unavailable">ইন্টিগ্রেশন প্রয়োজন</string>
+
+    <!-- Storage Management -->
+    <string name="storage_total_label">মোট SIAMO স্টোরেজ</string>
+    <string name="storage_media_label">মিডিয়া ও প্রোফাইল ছবি</string>
+    <string name="storage_cache_label">ক্যাশ ফাইল</string>
+    <string name="storage_other_label">অন্যান্য অ্যাপ ডেটা</string>
+    <string name="storage_clear_cache_action">ক্যাশ পরিষ্কার করুন</string>
+    <string name="storage_clear_cache_dialog_title">ক্যাশ ফাইল পরিষ্কার করবেন?</string>
+    <string name="storage_clear_cache_dialog_body">এটি শুধুমাত্র অস্থায়ী ক্যাশ ফাইল নিরাপদে মুছে ফেলবে। আপনার প্রোফাইল ছবি, সেটিংস বা ব্যক্তিগত ডেটা মুছে যাবে না।</string>
+    <string name="storage_clear_cache_success">ক্যাশ পরিষ্কার হয়েছে (%1$s খালি হয়েছে)</string>
+    <string name="storage_refresh">রিফ্রেশ</string>
+
+    <!-- Help & About -->
+    <string name="help_about_siamo_title">SIAMO সম্পর্কে</string>
+    <string name="help_about_siamo_body">SIAMO একটি শান্ত, যত্নসহকারে নির্মিত যোগাযোগ প্ল্যাটফর্ম—যার মূলে রয়েছে গোপনীয়তা, স্পষ্টতা এবং দীর্ঘস্থায়ী নকশা।</string>
+    <string name="help_faq_title">সহায়তা ও প্রশ্নোত্তর</string>
+    <string name="help_faq_q1">আমি কি আমার SIAMO ID পরিবর্তন করতে পারি?</string>
+    <string name="help_faq_a1">না। অ্যাকাউন্ট তৈরির সময় SIAMO ID স্বয়ংক্রিয়ভাবে তৈরি হয় এবং নির্ভরযোগ্য পরিচয়ের জন্য স্থায়ী থাকে।</string>
+    <string name="help_faq_q2">আমি কি @username বা ডিসপ্লে নাম পরিবর্তন করতে পারি?</string>
+    <string name="help_faq_a2">হ্যাঁ। ডিসপ্লে নাম যেকোনো সময় পরিবর্তন করা যাবে এবং উপলব্ধ থাকলে @username পরিবর্তন করা যাবে।</string>
+    <string name="help_faq_q3">ব্যাকআপ কি এখন সক্রিয়?</string>
+    <string name="help_faq_a3">এনক্রিপ্টেড ব্যাকআপ কাঠামো প্রস্তুত, তবে Google Drive ও Firebase ব্যাকআপ সেবা এখনও চালু করা হয়নি।</string>
+    <string name="help_contact_title">যোগাযোগ ও সহায়তা</string>
+    <string name="help_contact_unavailable">কনফিগার করা হলে সহায়তার মাধ্যম এখানে দেখা যাবে।</string>
+    <string name="help_legal_title">আইনি তথ্য</string>
+    <string name="help_legal_unavailable">প্রকাশিত হলে প্রাইভেসি পলিসি ও শর্তাবলীর লিংক এখানে যুক্ত হবে।</string>
+
+    <!-- Logout & Account Management -->
+    <string name="logout_dialog_title">SIAMO থেকে লগ আউট করবেন?</string>
+    <string name="logout_dialog_body">এটি শুধুমাত্র আপনার বর্তমান লোকাল সেশন সেটিংস নিরাপদে পরিষ্কার করবে। আপনার অ্যাকাউন্ট বা ডেটা মুছে যাবে না।</string>
+    <string name="logout_confirm">লগ আউট</string>
+    <string name="logout_success">লোকাল সেশন নিরাপদে পরিষ্কার হয়েছে</string>
+    <string name="delete_account_dialog_title">SIAMO অ্যাকাউন্ট মুছে ফেলবেন?</string>
+    <string name="delete_account_dialog_body">অ্যাকাউন্ট মুছে ফেলা স্থায়ী এবং লগ আউট থেকে আলাদা। এর জন্য সক্রিয় Firebase সংযোগ প্রয়োজন এবং অফলাইনে সম্পন্ন করা যায় না।</string>
+    <string name="delete_account_confirm">অগ্রসর হন</string>
+    <string name="delete_account_unavailable">ব্যাকএন্ড প্রয়োজন — কোনো অ্যাকাউন্ট মুছে ফেলা হয়নি</string>
+
+    <!-- Chat List -->
+    <string name="chat_new_action">নতুন চ্যাট</string>
+    <string name="chat_new_cd">নতুন চ্যাট শুরু করুন</string>
+    <string name="chat_loading">আলাপচারিতা লোড হচ্ছে…</string>
+    <string name="chat_error_generic">এই মুহূর্তে আলাপচারিতা লোড করা যাচ্ছে না।</string>
+    <string name="chat_retry">আবার চেষ্টা করুন</string>
+    <string name="chat_backend_notice">Firebase সেবা কনফিগার হলে রিয়েল-টাইম মেসেজিং সক্রিয় হবে।</string>
+    <string name="chat_type_image">ছবি</string>
+    <string name="chat_type_video">ভিডিও</string>
+    <string name="chat_type_file">ফাইল</string>
+    <string name="chat_type_voice">ভয়েস বার্তা</string>
+    <string name="chat_deleted_message">এই বার্তাটি মুছে ফেলা হয়েছে</string>
+    <string name="chat_forwarded_label">ফরওয়ার্ড করা</string>
+    <string name="chat_edited_label">সম্পাদিত</string>
+    <string name="chat_unread_cd">%1$dটি অপঠিত বার্তা</string>
+
+    <!-- New Chat -->
+    <string name="new_chat_title">নতুন চ্যাট</string>
+    <string name="new_chat_subtitle">স্থায়ী SIAMO ID অথবা অনন্য @username দিয়ে কাউকে খুঁজুন।</string>
+    <string name="new_chat_mode_username">@username</string>
+    <string name="new_chat_mode_siamo_id">SIAMO ID</string>
+    <string name="new_chat_username_placeholder">@username লিখুন</string>
+    <string name="new_chat_id_placeholder">যেমন SM-1234-ABCD</string>
+    <string name="new_chat_find_action">ব্যবহারকারী খুঁজুন</string>
+    <string name="new_chat_id_error_empty">একটি SIAMO ID লিখুন</string>
+    <string name="new_chat_id_error_format">সঠিক SIAMO ID লিখুন (যেমন SM-1234-ABCD)</string>
+    <string name="new_chat_backend_unavailable_title">ব্যবহারকারী খোঁজা অনুপলব্ধ</string>
+    <string name="new_chat_backend_unavailable_body">আপনার ইনপুট ফরম্যাট সঠিক, তবে Firebase ব্যাকএন্ড সেবা এখনও কনফিগার করা হয়নি। কোনো অনুসন্ধান করা হয়নি।</string>
+    <string name="new_chat_privacy_note">SIAMO ID স্থায়ী ও অনন্য। অনুসন্ধানে ব্যক্তিগত ফোন নম্বর প্রকাশ করা হয় না।</string>
+
+    <!-- Conversation Screen -->
+    <string name="conversation_default_title">আলাপচারিতা</string>
+    <string name="conversation_expiry_banner">পাঠানোর ২৪ ঘণ্টা পর বার্তাগুলো স্বয়ংক্রিয়ভাবে মেয়াদোত্তীর্ণ হয়ে যাবে।</string>
+    <string name="conversation_expiry_remaining">মেয়াদ শেষ হতে %1$dঘ %2$dমি বাকি</string>
+    <string name="conversation_expiry_minutes">মেয়াদ শেষ হতে %1$dমি বাকি</string>
+    <string name="conversation_expired">মেয়াদোত্তীর্ণ</string>
+    <string name="conversation_empty_title">এখনও কোনো বার্তা নেই</string>
+    <string name="conversation_empty_body">এই আলাপচারিতার বার্তাগুলো এখানে দেখা যাবে এবং ২৪ ঘণ্টা পর স্বয়ংক্রিয়ভাবে মুছে যাবে।</string>
+    <string name="conversation_loading">বার্তা লোড হচ্ছে…</string>
+    <string name="conversation_error_load">বার্তা লোড করা যাচ্ছে না।</string>
+    <string name="conversation_composer_placeholder">একটি বার্তা লিখুন</string>
+    <string name="conversation_send_cd">বার্তা পাঠান</string>
+    <string name="conversation_emoji_cd">ইমোজি পিকার চালু/বন্ধ করুন</string>
+    <string name="conversation_attach_cd">মিডিয়া বা ফাইল যুক্ত করুন</string>
+    <string name="conversation_voice_cd">ভয়েস বার্তা রেকর্ড করুন</string>
+    <string name="conversation_reply_action">উত্তর দিন</string>
+    <string name="conversation_forward_action">ফরওয়ার্ড</string>
+    <string name="conversation_replying_to">বার্তার উত্তর দিচ্ছেন</string>
+    <string name="conversation_cancel_reply_cd">উত্তর বাতিল করুন</string>
+    <string name="conversation_send_unavailable">মেসেজিং ব্যাকএন্ড এখনও কনফিগার করা হয়নি — বার্তা পাঠানো হয়নি।</string>
+    <string name="conversation_forward_unavailable">ফরওয়ার্ড করার জন্য সংযুক্ত Firebase ব্যাকএন্ড প্রয়োজন।</string>
+    <string name="conversation_attachment_unavailable">ফাইল বা মিডিয়া পাঠাতে Firebase Storage ও ব্যাকএন্ড প্রয়োজন।</string>
+    <string name="conversation_voice_unavailable">ভয়েস বার্তা আপলোডের জন্য সংযুক্ত ব্যাকএন্ড প্রয়োজন।</string>
+    <string name="conversation_error_empty">পাঠানোর আগে একটি বার্তা লিখুন</string>
+    <string name="conversation_error_too_long">বার্তাটি সর্বোচ্চ দৈর্ঘ্য অতিক্রম করেছে</string>
+    <string name="conversation_status_sending">পাঠানো হচ্ছে</string>
+    <string name="conversation_status_sent">পাঠানো হয়েছে</string>
+    <string name="conversation_status_delivered">পৌঁছেছে</string>
+    <string name="conversation_status_read">পঠিত</string>
+    <string name="conversation_status_failed">ব্যর্থ</string>
+    <string name="conversation_message_actions">বার্তার বিকল্প</string>
+    <string name="conversation_attach_sheet_title">সংযুক্তি শেয়ার করুন</string>
+    <string name="conversation_attach_image">ছবি</string>
+    <string name="conversation_attach_video">ভিডিও</string>
+    <string name="conversation_attach_file">ফাইল</string>
+    <string name="conversation_attach_voice">ভয়েস</string>
+    <string name="conversation_emoji_title">দ্রুত ইমোজি</string>
+
+    <!-- Authentication -->
+    <string name="auth_title_login">স্বাগতম</string>
+    <string name="auth_subtitle_login">আপনার ইমেইল ও পাসওয়ার্ড দিয়ে SIAMO অ্যাকাউন্টে সাইন ইন করুন।</string>
+    <string name="auth_title_register">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="auth_subtitle_register">SIAMO ব্যবহার শুরু করতে আপনার ইমেইল দিয়ে নিবন্ধন করুন।</string>
+    <string name="auth_tab_login">সাইন ইন</string>
+    <string name="auth_tab_register">নিবন্ধন</string>
+    <string name="auth_email_label">ইমেইল ঠিকানা</string>
+    <string name="auth_email_placeholder">you@example.com</string>
+    <string name="auth_password_label">পাসওয়ার্ড</string>
+    <string name="auth_password_placeholder">পাসওয়ার্ড লিখুন</string>
+    <string name="auth_confirm_password_label">পাসওয়ার্ড নিশ্চিত করুন</string>
+    <string name="auth_confirm_password_placeholder">পুনরায় পাসওয়ার্ড লিখুন</string>
+    <string name="auth_show_password">দেখুন</string>
+    <string name="auth_hide_password">লুকান</string>
+    <string name="auth_action_login">সাইন ইন করুন</string>
+    <string name="auth_action_register">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="auth_signing_in">সাইন ইন হচ্ছে…</string>
+    <string name="auth_creating_account">অ্যাকাউন্ট তৈরি হচ্ছে…</string>
+    <string name="auth_security_note">Firebase Authentication দ্বারা সুরক্ষিত। পাসওয়ার্ড কখনো লোকালি সংরক্ষিত হয় না।</string>
+    <string name="auth_error_empty_email">আপনার ইমেইল ঠিকানা লিখুন।</string>
+    <string name="auth_error_invalid_email">একটি সঠিক ইমেইল ঠিকানা লিখুন।</string>
+    <string name="auth_error_empty_password">আপনার পাসওয়ার্ড লিখুন।</string>
+    <string name="auth_error_password_short">পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে।</string>
+    <string name="auth_error_password_mismatch">পাসওয়ার্ড দুটি মিলছে না।</string>
+    <string name="auth_error_invalid_credentials">ভুল ইমেইল বা পাসওয়ার্ড। আবার চেষ্টা করুন।</string>
+    <string name="auth_error_email_in_use">এই ইমেইল দিয়ে ইতিমধ্যে একটি অ্যাকাউন্ট রয়েছে।</string>
+    <string name="auth_error_weak_password">আরও শক্তিশালী পাসওয়ার্ড ব্যবহার করুন (কমপক্ষে ৬ অক্ষর)।</string>
+    <string name="auth_error_user_disabled">এই অ্যাকাউন্টটি নিষ্ক্রিয় করা হয়েছে।</string>
+    <string name="auth_error_too_many_requests">অনেকবার চেষ্টা করা হয়েছে। কিছুক্ষণ পর আবার চেষ্টা করুন।</string>
+    <string name="auth_error_network">নেটওয়ার্ক সমস্যা। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="auth_error_unknown">যাচাইকরণ ব্যর্থ হয়েছে। আবার চেষ্টা করুন।</string>
+</resources>
